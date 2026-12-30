@@ -418,6 +418,20 @@ This approach improves responsiveness and reduces unnecessary API usage.
 | Google AI Studio | AI-assisted application development and prototyping |
 
 ---
+## 📁 Project Structure
+
+```text
+NagarSetu/
+├── src/              # Application source code
+├── .env.example      # Environment variable template
+├── .gitignore        # Git ignore rules
+├── index.html        # Application entry point
+├── metadata.json     # Application metadata
+├── package.json      # Dependencies and scripts
+├── server.ts         # Application server
+├── tsconfig.json     # TypeScript configuration
+├── vite.config.ts    # Vite configuration
+└── README.md         # Project documentation
 
 ## 🧪 Scenario-Based Testing
 
