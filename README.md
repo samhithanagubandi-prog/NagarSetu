@@ -564,7 +564,17 @@ A phased deployment could begin with selected junctions and existing data source
 
 ## 🤝 Acknowledgements
 
-Developed as part of IGNITE 2026 to explore how coordinated computational intelligence can address interconnected urban mobility challenges.
+Developed as part of IGNITE 2026 to explore how coordinated computational intelligence can address interconnected urban mobility challenges. 
+
+## Team Sadhyastra
+
+Developed collaboratively during IGNITE 2026, a 25-hour hackathon.
+
+- Samhitha Nagubandi
+- Chamarty Sasank
+- Saikiran Mula
+- Deepika Panchireddy
+
 
 Special acknowledgement to the open-source development ecosystem and geographic technology platforms supporting rapid software prototyping.
 
